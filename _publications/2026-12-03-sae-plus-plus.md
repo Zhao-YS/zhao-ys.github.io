@@ -7,8 +7,8 @@ excerpt: "SAE++ trains a second-level sparse autoencoder on the decoder weights 
 date: 2026-12-03
 venue: "Advances in Neural Information Processing Systems (NeurIPS)"
 paperurl: 'https://arxiv.org/abs/2606.16193'
-citation: '<b>Zhao, Y.</b>, Wang, H., Ganu, T., Nambi, A., Wang, H. (2026). &quot;SAE++: Cascaded Sparse Autoencoders Learn Multi-Level Visual Concepts in Multimodal LLMs.&quot; <i>Advances in Neural Information Processing Systems (NeurIPS)</i>.'
-authors: '<b>Yusong Zhao</b>, Hengyi Wang, Tanuja Ganu, Akshay Nambi, Hao Wang'
+citation: '<b>Zhao, Y.</b><sup>*</sup>, Wang, H.<sup>*</sup>, Ganu, T., Nambi, A., Wang, H. (2026). &quot;SAE++: Cascaded Sparse Autoencoders Learn Multi-Level Visual Concepts in Multimodal LLMs.&quot; <i>Advances in Neural Information Processing Systems (NeurIPS)</i>. (<sup>*</sup>co-first author)'
+authors: '<b>Yusong Zhao</b>*, Hengyi Wang*, Tanuja Ganu, Akshay Nambi, Hao Wang'
 teaser_image: /images/publications/sae-plus-plus.png
 codeurl: 'https://github.com/Wang-ML-Lab/sae-plus-plus'
 ---

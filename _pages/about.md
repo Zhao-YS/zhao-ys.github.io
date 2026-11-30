@@ -17,7 +17,7 @@ My CV can be found here: [CV](/files/Yusong_Zhao_CV.pdf)
 
 Publications
 ------
-<sup>&#42;</sup> denotes equal contribution.
+<sup>&#42;</sup> denotes co-first author.
 
 {% include base_path %}
 <div class="pub-list">

@@ -24,9 +24,9 @@ Interpretable and Trustworthy AI; LLM Post-Training and Continual Learning; Mult
 ---
 
 ## Publications
-<sup>&#42;</sup> denotes equal contribution.
+<sup>&#42;</sup> denotes co-first author.
 
-1. **Yusong Zhao**, Hengyi Wang, Tanuja Ganu, Akshay Nambi, and Hao Wang. "SAE++: Cascaded Sparse Autoencoders Learn Multi-Level Visual Concepts in Multimodal LLMs." *Advances in Neural Information Processing Systems (NeurIPS)*, 2026. [arXiv:2606.16193](https://arxiv.org/abs/2606.16193)
+1. **Yusong Zhao**<sup>&#42;</sup>, Hengyi Wang<sup>&#42;</sup>, Tanuja Ganu, Akshay Nambi, and Hao Wang. "SAE++: Cascaded Sparse Autoencoders Learn Multi-Level Visual Concepts in Multimodal LLMs." *Advances in Neural Information Processing Systems (NeurIPS)*, 2026. [arXiv:2606.16193](https://arxiv.org/abs/2606.16193)
 2. Tunyu Zhang, Zihao Zhao, **Yusong Zhao**, Haizhou Shi, Zhuohang Li, Haoxian Chen, Hao Wang, and Dimitris N. Metaxas. "Sequential Probabilistic Uncertainty Estimation for Parallel Multi-Agent Reasoning Systems." *Advances in Neural Information Processing Systems (NeurIPS)*, 2026. [arXiv:2610.08901](https://arxiv.org/abs/2610.08901)
 3. Zihao Zhao, Tunyu Zhang, Haizhou Shi, **Yusong Zhao**, Xinxi Zhang, and Hao Wang. "When Debate Helps: Proposal Supply and Verification-Aware Readout in Multi-Agent Reasoning." *Advances in Neural Information Processing Systems (NeurIPS)*, 2026. [arXiv:2610.04686](https://arxiv.org/abs/2610.04686)
 4. **Yusong Zhao**, Zihao Zhao, Zirui Zhang, Tunyu Zhang, Ziyan Wang, Yi Wang, Chengzhi Mao, and Hao Wang. "SAEPO: Sparse-Autoencoder-Guided Credit Assignment for Policy Optimization." *arXiv preprint arXiv:2611.29936*, 2026. [arXiv:2611.29936](https://arxiv.org/abs/2611.29936)
