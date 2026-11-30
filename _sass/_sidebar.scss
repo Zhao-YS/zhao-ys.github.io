@@ -258,3 +258,39 @@
     }
   }
 }
+
+/*
+   Small screens: no "Follow" dropdown. Show the profile links directly,
+   as a wrapping row under the name and bio.
+   ========================================================================== */
+
+@media screen and (max-width: $large - 1px) {
+  .author__urls-wrapper {
+    display: block;
+    margin-top: 0.75em;
+    cursor: default;
+    z-index: auto;
+  }
+
+  .author__urls {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 0.25em 1.25em;
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    z-index: auto;
+
+    &:before,
+    &:after {
+      display: none;
+    }
+
+    a {
+      margin-bottom: 0;
+    }
+  }
+}
