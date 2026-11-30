@@ -1,78 +1,61 @@
 # Yusong Zhao
-yz4406@columbia.edu | [GitHub](https://github.com/zhao-ys) | [LinkedIn](https://linkedin.com/in/yusongzhao)
-
----
-
-## About Me
-I am a data scientist and researcher passionate about leveraging **deep learning** and **statistical machine learning** to tackle real-world challenges. My work spans diverse domains, including **computer vision**, **neuroscience**, **recommender systems**, and **healthcare**. I am particularly excited about integrating **Large Language Models (LLMs)** into multi-modal systems and developing robust, explainable AI frameworks that make meaningful contributions to society.
+yusongz@illinois.edu | [GitHub](https://github.com/zhao-ys) | [CV (PDF)](/files/Yusong_Zhao_CV.pdf)
 
 ---
 
 ## Education
+- **University of Illinois Urbana-Champaign**, Champaign, IL  
+  *Ph.D. in Information Sciences* (Aug 2026 – Present)  
+
+- **Rutgers University**, New Brunswick, NJ  
+  *Ph.D. Student in Computer Science (transferred to UIUC)* (Sep 2025 – Aug 2026)  
+
 - **Columbia University**, New York, NY  
-  *Master of Science in Data Science* (Feb 2024)  
-  *Relevant Coursework:* Deep Learning for NLP, Statistical Inference & Modeling, Machine Learning, Exploratory Data Analysis, and Bayesian Statistics  
+  *Master of Science in Data Science* (Sep 2022 – Feb 2024)  
 
 - **Shanghai Jiao Tong University**, Shanghai, China  
-  *Bachelor of Science in Biotechnology (Bioinformatics Track)* (Jun 2022)  
-  *Relevant Coursework:* Algorithms, Machine Learning, Programming Approaches, Biostatistics, Computational Genomics  
+  *Bachelor of Science in Biotechnology (Bioinformatics Track)* (Sep 2018 – Jun 2022)  
 
 ---
 
 ## Research Interests
-I am deeply interested in advancing AI through research in **deep learning** and **statistical methods**. My research focuses on:  
-- Developing interpretable AI models for **neural representation analysis** in biological and artificial networks.  
-- Improving **recommender systems** using Bayesian frameworks to tackle interpretability and robustness.  
-- Applying **machine learning** in **bioinformatics**, particularly in disease association studies and personalized medicine.  
-- Exploring emerging applications of **LLMs** in **multi-modal systems**, **explainable AI**, and **robust data-driven decision-making**.
+Interpretable and Trustworthy AI; LLM Post-Training and Continual Learning; Multi-Agent Reasoning and Coordination.
 
 ---
 
 ## Publications
-1. Qiuying Dai, Yanyi Chu, Zhiqi Li, **Yusong Zhao**, et al. "MDA-CF: Predicting MiRNA-Disease Associations Based on a Cascade Forest Model by Fusing Multi-Source Information." *Computers in Biology and Medicine* 136:104706 (2021). [DOI:10.1016/j.compbiomed.2021.104706](https://doi.org/10.1016/j.compbiomed.2021.104706).
+<sup>&#42;</sup> denotes equal contribution.
+
+1. **Yusong Zhao**, Hengyi Wang, Tanuja Ganu, Akshay Nambi, and Hao Wang. "SAE++: Cascaded Sparse Autoencoders Learn Multi-Level Visual Concepts in Multimodal LLMs." *Advances in Neural Information Processing Systems (NeurIPS)*, 2026. [arXiv:2606.16193](https://arxiv.org/abs/2606.16193)
+2. Tunyu Zhang, Zihao Zhao, **Yusong Zhao**, Haizhou Shi, Zhuohang Li, Haoxian Chen, Hao Wang, and Dimitris N. Metaxas. "Sequential Probabilistic Uncertainty Estimation for Parallel Multi-Agent Reasoning Systems." *Advances in Neural Information Processing Systems (NeurIPS)*, 2026. [arXiv:2610.08901](https://arxiv.org/abs/2610.08901)
+3. Zihao Zhao, Tunyu Zhang, Haizhou Shi, **Yusong Zhao**, Xinxi Zhang, and Hao Wang. "When Debate Helps: Proposal Supply and Verification-Aware Readout in Multi-Agent Reasoning." *Advances in Neural Information Processing Systems (NeurIPS)*, 2026. [arXiv:2610.04686](https://arxiv.org/abs/2610.04686)
+4. **Yusong Zhao**, Zihao Zhao, Zirui Zhang, Tunyu Zhang, Ziyan Wang, Yi Wang, Chengzhi Mao, and Hao Wang. "SAEPO: Sparse-Autoencoder-Guided Credit Assignment for Policy Optimization." *arXiv preprint arXiv:2611.29936*, 2026. [arXiv:2611.29936](https://arxiv.org/abs/2611.29936)
+5. **Yusong Zhao**, Edgar Y. Walker, Hao Wang, and Lu Mi. "Structured Visual Landscape: Generating Preferred Representations in Biological and Artificial Neural Networks." *arXiv preprint arXiv:2611.03597*, 2026. [arXiv:2611.03597](https://arxiv.org/abs/2611.03597)
+6. Wenyuan Wang<sup>&#42;</sup>, **Yusong Zhao**<sup>&#42;</sup>, Zihao Xu<sup>&#42;</sup>, Hengyi Wang<sup>&#42;</sup>, Qi Xu<sup>&#42;</sup>, Zhigang Hua<sup>&#42;</sup>, Yan Xie, Yi Wang, Zihao Zhao, Bo Long, Chengzhi Mao, Shuang Yang, Hengguan Huang, and Hao Wang. "Probabilistic Residual Learning for Online Recommendations." *Proceedings of the 20th ACM Conference on Recommender Systems (RecSys '26)*, 2026. [arXiv:2607.20863](https://arxiv.org/abs/2607.20863)
+7. Qiuying Dai, Yanyi Chu, Zhiqi Li, **Yusong Zhao**, Xueying Mao, Yanjing Wang, Yi Xiong, and Dong-Qing Wei. "MDA-CF: Predicting miRNA-Disease Associations Based on a Cascade Forest Model by Fusing Multi-Source Information." *Computers in Biology and Medicine*, 136:104706, 2021. [DOI:10.1016/j.compbiomed.2021.104706](https://doi.org/10.1016/j.compbiomed.2021.104706)
 
 ---
 
 ## Research Experience
 ### Rutgers University, New Brunswick, NJ  
-**Research Intern** (Mar 2024 – Present)  
-- Conducted research on interpreting neural representations in biological and artificial networks, applying structured latent space modeling to enhance interpretability and feature analysis.  
-- Applied advanced generative models (e.g., VAEs and Diffusion Models) to improve image quality and realism.  
-- Collaborated on improving recommendation systems through Bayesian statistical modeling, enhancing model robustness and transparency.  
+**Research Intern, Machine Learning Lab** (Mar 2024 – Aug 2025)  
+- Developed a structured visual-representation framework that uses neuronal activations as priors for VAE and diffusion models, generating preferred images for biological neural systems and artificial networks.  
+- Applied PCA and latent-space interventions to neuronal recordings and representations learned from CIFAR-10 and ImageNet; designed sampling and optimization strategies to improve image diversity and realism.  
+- Co-developed Probabilistic Residual Learning for recommender systems; implemented DLRM and NCF baselines, extracted user representations for clustering, and selected cluster configurations using AIC and BIC.  
 
 ### Shanghai Jiao Tong University, Shanghai, China  
-**Undergraduate Researcher** (Jan 2021 – Jun 2022)  
-- Developed predictive models for miRNA-disease associations, integrating multi-source biological data and implementing machine learning methods (e.g., gcForest) for robust classification.  
-- Conducted computational biology research on protein interaction networks and structural genomics, contributing to interdisciplinary projects bridging data science and bioinformatics.  
+**Research Group Member, State Key Laboratory of Microbial Metabolism** (Jan 2021 – Jun 2022)  
+- Built an autoencoder and self-attention drug–drug interaction predictor (over 90% accuracy); curated miRNA–disease data for a cascade-forest model published in *Computers in Biology and Medicine*.  
 
 ---
 
-## Selected Projects
-- **Structured Visual Representation Landscape for Neural Networks**  
-  Designed a novel framework using **neuronal activation as a prior** for latent space models, enabling feature interpretability in biological and artificial neural networks. Integrated generative models like Variational Autoencoders (VAE) and Diffusion Models for enhanced image realism and diversity.  
-
-- **Probabilistic Residual User Clustering for Recommender Systems**  
-  Implemented foundational recommendation algorithms (e.g., DLRM, NCF) and redesigned architectures for user embedding extraction. Applied Bayesian clustering methods to improve model interpretability and robustness across multiple datasets.  
-
-- **miRNA-Disease Association Prediction**  
-  Built a cascade forest model to predict miRNA-disease associations using multi-source biological data. Improved data integration and dimensionality reduction techniques to enhance prediction accuracy, achieving **state-of-the-art performance (AUC = 0.94)**.  
-
----
-
-## Technical Skills
-- **Programming Languages:** Python, R, C/C++, SQL, MATLAB  
-- **Frameworks & Tools:** PyTorch, TensorFlow, NumPy, Pandas, Keras, Git, Scikit-learn, Linux  
-- **Specialized Knowledge:** Bayesian Inference, Generative Models, Statistical Machine Learning  
-
----
-
-## Awards
-- **Academic Progress Scholarship**, Shanghai Jiao Tong University (2021)  
-- **Undergraduate Scholarship**, Shanghai Jiao Tong University (2020, 2021)  
+## Academic Service
+- Reviewer, International Conference on Machine Learning (ICML), 2026 (**Gold Reviewer**)  
+- Reviewer, Conference on Neural Information Processing Systems (NeurIPS), 2026 (**Top Reviewer**)  
+- Reviewer, AAAI Conference on Artificial Intelligence (AAAI), 2027  
 
 ---
 
 ## Contact  
-Feel free to reach out for collaborations or questions about my research:  
-**Email:** yz4406@columbia.edu  
+**Email:** yusongz@illinois.edu  
 **GitHub:** [github.com/zhao-ys](https://github.com/zhao-ys)  

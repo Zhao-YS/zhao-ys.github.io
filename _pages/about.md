@@ -8,14 +8,24 @@ redirect_from:
 ---
 
 
-I'm Yusong Zhao(赵 昱淞), a researcher with a strong passion for leveraging deep learning and statistical machine learning to address real-world challenges in areas such as computer vision, bioinformatics, recommender systems, and healthcare. My recent work focuses on developing interpretable and robust AI frameworks, with an emphasis on the intersection of Bayesian statistical methods and neural generative models. I received my Master’s degree in Data Science from Columbia University, where I honed my expertise in advanced machine learning and statistical inference. Prior to that, I completed my undergraduate studies in Bioinformatics at Shanghai Jiao Tong University. I am eager to contribute to the development of innovative AI systems that advance both theory and practice, improving lives through technology.
+I'm Yusong Zhao (赵 昱淞), a Ph.D. student in Information Sciences at the University of Illinois Urbana-Champaign. My research interests are interpretable and trustworthy AI, LLM post-training and continual learning, and multi-agent reasoning and coordination. My recent work includes SAE++ (NeurIPS 2026), which uses cascaded sparse autoencoders to learn multi-level visual concepts in multimodal LLMs, along with work on uncertainty estimation and debate in multi-agent reasoning systems and on probabilistic residual learning for recommender systems. Before joining UIUC, I started my Ph.D. in Computer Science at Rutgers University, where I had earlier been a research intern in the Machine Learning Lab. I received my Master's degree in Data Science from Columbia University and my Bachelor's degree in Biotechnology (Bioinformatics Track) from Shanghai Jiao Tong University.
 
 
 CV
 ------
-My CV can be found here: [CV](	
-http://zhao-ys.github.io/files/Yusong_Zhao_Resume_draft.pdf)
+My CV can be found here: [CV](/files/Yusong_Zhao_CV.pdf)
 
 Publications
 ------
-1. Qiuying Dai, Yanyi Chu, Zhiqi Li, **Yusong Zhao**, et al. "MDA-CF: Predicting MiRNA-Disease Associations Based on a Cascade Forest Model by Fusing Multi-Source Information." *Computers in Biology and Medicine* 136:104706 (2021). [DOI:10.1016/j.compbiomed.2021.104706](https://doi.org/10.1016/j.compbiomed.2021.104706).
+<sup>&#42;</sup> denotes equal contribution.
+
+{% include base_path %}
+<div class="pub-list">
+{% for post in site.publications reversed %}{% include publication-card.html %}{% endfor %}
+</div>
+
+Academic Service
+------
+- Reviewer, International Conference on Machine Learning (ICML), 2026 (**Gold Reviewer**)
+- Reviewer, Conference on Neural Information Processing Systems (NeurIPS), 2026 (**Top Reviewer**)
+- Reviewer, AAAI Conference on Artificial Intelligence (AAAI), 2027
